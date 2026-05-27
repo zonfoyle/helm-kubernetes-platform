@@ -214,25 +214,25 @@ helm uninstall flask-platform
 
 ### Flask Application Response
 
-Shows the Flask application successfully responding inside the Kubernetes environment.
+![Flask App Response](screenshots/helm-app-response.png)
 
 ---
 
 ### Health Check Endpoint
 
-Shows the application health endpoint responding successfully.
+![Health Endpoint](screenshots/helm-health-endpoint.png)
 
 ---
 
 ### Kubernetes Deployments, Services, and HPA
 
-Shows active Kubernetes deployments, pods, services, and Horizontal Pod Autoscaler resources managed through Helm.
+![Kubernetes Resources](screenshots/helm-kubernetes-resources.png)
 
 ---
 
 ### Helm Release Management
 
-Shows the Helm chart successfully installed and deployed inside the Kubernetes cluster.
+![Helm Release](screenshots/helm-release-management.png)
 
 ---
 
