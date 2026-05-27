@@ -1,0 +1,24 @@
+replicaCount: 2
+
+image:
+  repository: zonfoyle/helm-kubernetes-platform
+  tag: latest
+  pullPolicy: IfNotPresent
+
+app:
+  name: helm-kubernetes-platform
+  environment: local
+
+service:
+  type: ClusterIP
+  port: 5000
+
+ingress:
+  enabled: false
+  host: flask.local
+
+autoscaling:
+  enabled: true
+  minReplicas: 2
+  maxReplicas: 5
+  targetCPUUtilizationPercentage: 70

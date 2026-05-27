@@ -1,0 +1,24 @@
+name: Helm Chart Validation
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+jobs:
+  helm-validation:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Helm
+        uses: azure/setup-helm@v4
+
+      - name: Lint Helm chart
+        run: helm lint chart/flask-platform
+
+      - name: Render Helm templates
+        run: helm template flask-platform chart/flask-platform
